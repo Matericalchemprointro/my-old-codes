@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Schedule>
+	<MovieItem>
+		<Name>不二神探</Name>
+		<Director>王子鸣</Director>
+		<Actor>文章,李连杰</Actor>
+		<Type>Action</Type>
+		<Story>...</Story>
+		<Price>60</Price>
+		<Time>9:00</Time>
+	</MovieItem>
+	<MovieItem>
+		<Name>西游降魔篇</Name>
+		<Director>周星驰</Director>
+		<Actor>文章,舒淇</Actor>
+		<Type>Comedy</Type>
+		<Story>...</Story>
+		<Price>80</Price>
+		<Time>11:20</Time>
+	</MovieItem>
+</Schedule>

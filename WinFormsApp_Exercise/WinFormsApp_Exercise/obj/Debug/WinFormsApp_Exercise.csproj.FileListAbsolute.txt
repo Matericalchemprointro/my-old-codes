@@ -1,0 +1,9 @@
+D:\project\WinFormsApp_Exercise\WinFormsApp_Exercise\obj\Debug\WinFormsApp_Exercise.csproj.AssemblyReference.cache
+D:\project\WinFormsApp_Exercise\WinFormsApp_Exercise\obj\Debug\WinFormsApp_Exercise.Properties.Resources.resources
+D:\project\WinFormsApp_Exercise\WinFormsApp_Exercise\obj\Debug\WinFormsApp_Exercise.csproj.GenerateResource.cache
+D:\project\WinFormsApp_Exercise\WinFormsApp_Exercise\obj\Debug\WinFormsApp_Exercise.csproj.CoreCompileInputs.cache
+D:\project\WinFormsApp_Exercise\WinFormsApp_Exercise\bin\Debug\WinFormsApp_Exercise.exe.config
+D:\project\WinFormsApp_Exercise\WinFormsApp_Exercise\bin\Debug\WinFormsApp_Exercise.exe
+D:\project\WinFormsApp_Exercise\WinFormsApp_Exercise\bin\Debug\WinFormsApp_Exercise.pdb
+D:\project\WinFormsApp_Exercise\WinFormsApp_Exercise\obj\Debug\WinFormsApp_Exercise.exe
+D:\project\WinFormsApp_Exercise\WinFormsApp_Exercise\obj\Debug\WinFormsApp_Exercise.pdb

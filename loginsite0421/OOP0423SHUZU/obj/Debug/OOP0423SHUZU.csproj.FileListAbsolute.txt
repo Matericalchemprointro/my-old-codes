@@ -1,0 +1,7 @@
+D:\project\loginsite0421\OOP0423SHUZU\bin\Debug\OOP0423SHUZU.exe.config
+D:\project\loginsite0421\OOP0423SHUZU\bin\Debug\OOP0423SHUZU.exe
+D:\project\loginsite0421\OOP0423SHUZU\bin\Debug\OOP0423SHUZU.pdb
+D:\project\loginsite0421\OOP0423SHUZU\obj\Debug\OOP0423SHUZU.csproj.AssemblyReference.cache
+D:\project\loginsite0421\OOP0423SHUZU\obj\Debug\OOP0423SHUZU.csproj.CoreCompileInputs.cache
+D:\project\loginsite0421\OOP0423SHUZU\obj\Debug\OOP0423SHUZU.exe
+D:\project\loginsite0421\OOP0423SHUZU\obj\Debug\OOP0423SHUZU.pdb

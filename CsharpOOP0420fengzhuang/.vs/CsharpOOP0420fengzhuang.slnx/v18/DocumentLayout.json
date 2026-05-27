@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\project\\CsharpOOP0420fengzhuang\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CF554E4C-428F-43B1-9E79-03FBFEFB0741}|CsharpOOP0420fengzhuang\\CsharpOOP0420fengzhuang.csproj|d:\\project\\csharpoop0420fengzhuang\\csharpoop0420fengzhuang\\vipstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF554E4C-428F-43B1-9E79-03FBFEFB0741}|CsharpOOP0420fengzhuang\\CsharpOOP0420fengzhuang.csproj|solutionrelative:csharpoop0420fengzhuang\\vipstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF554E4C-428F-43B1-9E79-03FBFEFB0741}|CsharpOOP0420fengzhuang\\CsharpOOP0420fengzhuang.csproj|d:\\project\\csharpoop0420fengzhuang\\csharpoop0420fengzhuang\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF554E4C-428F-43B1-9E79-03FBFEFB0741}|CsharpOOP0420fengzhuang\\CsharpOOP0420fengzhuang.csproj|solutionrelative:csharpoop0420fengzhuang\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59B9246D-A176-4FA1-B1C9-18CBF28249E1}|PythonApplication1\\PythonApplication1.pyproj|D:\\project\\CsharpOOP0420fengzhuang\\PythonApplication1\\PythonApplication1.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{59B9246D-A176-4FA1-B1C9-18CBF28249E1}|PythonApplication1\\PythonApplication1.pyproj|solutionrelative:PythonApplication1\\PythonApplication1.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF554E4C-428F-43B1-9E79-03FBFEFB0741}|CsharpOOP0420fengzhuang\\CsharpOOP0420fengzhuang.csproj|d:\\project\\csharpoop0420fengzhuang\\csharpoop0420fengzhuang\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF554E4C-428F-43B1-9E79-03FBFEFB0741}|CsharpOOP0420fengzhuang\\CsharpOOP0420fengzhuang.csproj|solutionrelative:csharpoop0420fengzhuang\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF554E4C-428F-43B1-9E79-03FBFEFB0741}|CsharpOOP0420fengzhuang\\CsharpOOP0420fengzhuang.csproj|d:\\project\\csharpoop0420fengzhuang\\csharpoop0420fengzhuang\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF554E4C-428F-43B1-9E79-03FBFEFB0741}|CsharpOOP0420fengzhuang\\CsharpOOP0420fengzhuang.csproj|solutionrelative:csharpoop0420fengzhuang\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PythonApplication1.py",
+              "DocumentMoniker": "D:\\project\\CsharpOOP0420fengzhuang\\PythonApplication1\\PythonApplication1.py",
+              "RelativeDocumentMoniker": "PythonApplication1\\PythonApplication1.py",
+              "ToolTip": "D:\\project\\CsharpOOP0420fengzhuang\\PythonApplication1\\PythonApplication1.py",
+              "RelativeToolTip": "PythonApplication1\\PythonApplication1.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-04-20T07:03:30.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VIPstudent.cs",
+              "DocumentMoniker": "D:\\project\\CsharpOOP0420fengzhuang\\CsharpOOP0420fengzhuang\\VIPstudent.cs",
+              "RelativeDocumentMoniker": "CsharpOOP0420fengzhuang\\VIPstudent.cs",
+              "ToolTip": "D:\\project\\CsharpOOP0420fengzhuang\\CsharpOOP0420fengzhuang\\VIPstudent.cs",
+              "RelativeToolTip": "CsharpOOP0420fengzhuang\\VIPstudent.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABoAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T03:00:24.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "teacher.cs",
+              "DocumentMoniker": "D:\\project\\CsharpOOP0420fengzhuang\\CsharpOOP0420fengzhuang\\teacher.cs",
+              "RelativeDocumentMoniker": "CsharpOOP0420fengzhuang\\teacher.cs",
+              "ToolTip": "D:\\project\\CsharpOOP0420fengzhuang\\CsharpOOP0420fengzhuang\\teacher.cs",
+              "RelativeToolTip": "CsharpOOP0420fengzhuang\\teacher.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAACQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T02:44:22.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "student.cs",
+              "DocumentMoniker": "D:\\project\\CsharpOOP0420fengzhuang\\CsharpOOP0420fengzhuang\\student.cs",
+              "RelativeDocumentMoniker": "CsharpOOP0420fengzhuang\\student.cs",
+              "ToolTip": "D:\\project\\CsharpOOP0420fengzhuang\\CsharpOOP0420fengzhuang\\student.cs",
+              "RelativeToolTip": "CsharpOOP0420fengzhuang\\student.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAD4vyIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T02:08:25.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\project\\CsharpOOP0420fengzhuang\\CsharpOOP0420fengzhuang\\Program.cs",
+              "RelativeDocumentMoniker": "CsharpOOP0420fengzhuang\\Program.cs",
+              "ToolTip": "D:\\project\\CsharpOOP0420fengzhuang\\CsharpOOP0420fengzhuang\\Program.cs",
+              "RelativeToolTip": "CsharpOOP0420fengzhuang\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwBQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T02:07:23.416Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+D:\project\SocketTest\SocketTest\bin\Debug\SocketTest.exe.config
+D:\project\SocketTest\SocketTest\bin\Debug\SocketTest.exe
+D:\project\SocketTest\SocketTest\bin\Debug\SocketTest.pdb
+D:\project\SocketTest\SocketTest\obj\Debug\SocketTest.csproj.AssemblyReference.cache
+D:\project\SocketTest\SocketTest\obj\Debug\SocketTest.FrmMain.resources
+D:\project\SocketTest\SocketTest\obj\Debug\SocketTest.Properties.Resources.resources
+D:\project\SocketTest\SocketTest\obj\Debug\SocketTest.csproj.GenerateResource.cache
+D:\project\SocketTest\SocketTest\obj\Debug\SocketTest.csproj.CoreCompileInputs.cache
+D:\project\SocketTest\SocketTest\obj\Debug\SocketTest.exe
+D:\project\SocketTest\SocketTest\obj\Debug\SocketTest.pdb

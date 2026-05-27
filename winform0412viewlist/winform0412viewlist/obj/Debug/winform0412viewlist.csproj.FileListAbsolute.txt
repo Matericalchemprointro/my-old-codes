@@ -1,0 +1,13 @@
+D:\project\winform0412viewlist\winform0412viewlist\bin\Debug\winform0412viewlist.exe.config
+D:\project\winform0412viewlist\winform0412viewlist\bin\Debug\winform0412viewlist.exe
+D:\project\winform0412viewlist\winform0412viewlist\bin\Debug\winform0412viewlist.pdb
+D:\project\winform0412viewlist\winform0412viewlist\obj\Debug\winform0412viewlist.csproj.AssemblyReference.cache
+D:\project\winform0412viewlist\winform0412viewlist\obj\Debug\winform0412viewlist.Form1.resources
+D:\project\winform0412viewlist\winform0412viewlist\obj\Debug\winform0412viewlist.FrmEditStudent.resources
+D:\project\winform0412viewlist\winform0412viewlist\obj\Debug\winform0412viewlist.homework0413.resources
+D:\project\winform0412viewlist\winform0412viewlist\obj\Debug\winform0412viewlist.homework04132.resources
+D:\project\winform0412viewlist\winform0412viewlist\obj\Debug\winform0412viewlist.Properties.Resources.resources
+D:\project\winform0412viewlist\winform0412viewlist\obj\Debug\winform0412viewlist.csproj.GenerateResource.cache
+D:\project\winform0412viewlist\winform0412viewlist\obj\Debug\winform0412viewlist.csproj.CoreCompileInputs.cache
+D:\project\winform0412viewlist\winform0412viewlist\obj\Debug\winform0412viewlist.exe
+D:\project\winform0412viewlist\winform0412viewlist\obj\Debug\winform0412viewlist.pdb

@@ -1,0 +1,10 @@
+D:\project\WinFormsApp_Exercise\XmltoLinqWithCameraTest522\bin\Debug\XmltoLinqWithCameraTest522.exe.config
+D:\project\WinFormsApp_Exercise\XmltoLinqWithCameraTest522\bin\Debug\XmltoLinqWithCameraTest522.exe
+D:\project\WinFormsApp_Exercise\XmltoLinqWithCameraTest522\bin\Debug\XmltoLinqWithCameraTest522.pdb
+D:\project\WinFormsApp_Exercise\XmltoLinqWithCameraTest522\obj\Debug\XmltoLinqWithCameraTest522.csproj.AssemblyReference.cache
+D:\project\WinFormsApp_Exercise\XmltoLinqWithCameraTest522\obj\Debug\XmltoLinqWithCameraTest522.FrmMain.resources
+D:\project\WinFormsApp_Exercise\XmltoLinqWithCameraTest522\obj\Debug\XmltoLinqWithCameraTest522.Properties.Resources.resources
+D:\project\WinFormsApp_Exercise\XmltoLinqWithCameraTest522\obj\Debug\XmltoLinqWithCameraTest522.csproj.GenerateResource.cache
+D:\project\WinFormsApp_Exercise\XmltoLinqWithCameraTest522\obj\Debug\XmltoLinqWithCameraTest522.csproj.CoreCompileInputs.cache
+D:\project\WinFormsApp_Exercise\XmltoLinqWithCameraTest522\obj\Debug\XmltoLinqWithCameraTest522.exe
+D:\project\WinFormsApp_Exercise\XmltoLinqWithCameraTest522\obj\Debug\XmltoLinqWithCameraTest522.pdb

@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\project\\homework0416\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8AA2A361-0E69-44EE-82FF-D6DCE3CF08C1}|homework0416\\homework0416.csproj|D:\\project\\homework0416\\homework0416\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AA2A361-0E69-44EE-82FF-D6DCE3CF08C1}|homework0416\\homework0416.csproj|solutionrelative:homework0416\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AA2A361-0E69-44EE-82FF-D6DCE3CF08C1}|homework0416\\homework0416.csproj|D:\\project\\homework0416\\homework0416\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AA2A361-0E69-44EE-82FF-D6DCE3CF08C1}|homework0416\\homework0416.csproj|solutionrelative:homework0416\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AA2A361-0E69-44EE-82FF-D6DCE3CF08C1}|homework0416\\homework0416.csproj|D:\\project\\homework0416\\homework0416\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AA2A361-0E69-44EE-82FF-D6DCE3CF08C1}|homework0416\\homework0416.csproj|solutionrelative:homework0416\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Person.cs",
+              "DocumentMoniker": "D:\\project\\homework0416\\homework0416\\Person.cs",
+              "RelativeDocumentMoniker": "homework0416\\Person.cs",
+              "ToolTip": "D:\\project\\homework0416\\homework0416\\Person.cs",
+              "RelativeToolTip": "homework0416\\Person.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAmwA0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T12:26:38.14Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\project\\homework0416\\homework0416\\Program.cs",
+              "RelativeDocumentMoniker": "homework0416\\Program.cs",
+              "ToolTip": "D:\\project\\homework0416\\homework0416\\Program.cs",
+              "RelativeToolTip": "homework0416\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T12:53:53.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\project\\homework0416\\homework0416\\Form1.cs",
+              "RelativeDocumentMoniker": "homework0416\\Form1.cs",
+              "ToolTip": "D:\\project\\homework0416\\homework0416\\Form1.cs",
+              "RelativeToolTip": "homework0416\\Form1.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAB0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T12:53:06.388Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

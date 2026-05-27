@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\project\\Adanvace0520shijianWinform\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EC48DC26-846E-4548-A605-6AEA7A71D634}|ProductionSystem.DAL\\ProductionSystem.DAL.csproj|d:\\project\\adanvace0520shijianwinform\\productionsystem.dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC48DC26-846E-4548-A605-6AEA7A71D634}|ProductionSystem.DAL\\ProductionSystem.DAL.csproj|solutionrelative:productionsystem.dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC48DC26-846E-4548-A605-6AEA7A71D634}|ProductionSystem.DAL\\ProductionSystem.DAL.csproj|d:\\project\\adanvace0520shijianwinform\\productionsystem.dal\\productionsystem.dal||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{EC48DC26-846E-4548-A605-6AEA7A71D634}|ProductionSystem.DAL\\ProductionSystem.DAL.csproj|solutionrelative:productionsystem.dal\\productionsystem.dal||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22811D18-78CE-4F13-9D29-69198F0555D2}|ProductionSystem.Entities\\ProductionSystem.Entities.csproj|d:\\project\\adanvace0520shijianwinform\\productionsystem.entities\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22811D18-78CE-4F13-9D29-69198F0555D2}|ProductionSystem.Entities\\ProductionSystem.Entities.csproj|solutionrelative:productionsystem.entities\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5F8D218-9565-481F-80C0-0CE1E043B443}|Production.DLL\\Production.DLL.csproj|d:\\project\\adanvace0520shijianwinform\\production.dll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5F8D218-9565-481F-80C0-0CE1E043B443}|Production.DLL\\Production.DLL.csproj|solutionrelative:production.dll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2605510-78AE-4D6E-A414-E4C769688117}|Adanvace0520shijianWinform\\Adanvace0520shijianWinform.csproj|d:\\project\\adanvace0520shijianwinform\\adanvace0520shijianwinform\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C2605510-78AE-4D6E-A414-E4C769688117}|Adanvace0520shijianWinform\\Adanvace0520shijianWinform.csproj|solutionrelative:adanvace0520shijianwinform\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductionSystem.DAL",
+              "DocumentMoniker": "D:\\project\\Adanvace0520shijianWinform\\ProductionSystem.DAL\\ProductionSystem.DAL",
+              "RelativeDocumentMoniker": "ProductionSystem.DAL\\ProductionSystem.DAL",
+              "ToolTip": "D:\\project\\Adanvace0520shijianWinform\\ProductionSystem.DAL\\ProductionSystem.DAL*",
+              "RelativeToolTip": "ProductionSystem.DAL\\ProductionSystem.DAL*",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-20T06:44:49.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\project\\Adanvace0520shijianWinform\\ProductionSystem.Entities\\Class1.cs",
+              "RelativeDocumentMoniker": "ProductionSystem.Entities\\Class1.cs",
+              "ToolTip": "D:\\project\\Adanvace0520shijianWinform\\ProductionSystem.Entities\\Class1.cs*",
+              "RelativeToolTip": "ProductionSystem.Entities\\Class1.cs*",
+              "ViewState": "AgIAABgAAAAAAAAAAAAuwDIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:32:01.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\project\\Adanvace0520shijianWinform\\ProductionSystem.DAL\\Class1.cs",
+              "RelativeDocumentMoniker": "ProductionSystem.DAL\\Class1.cs",
+              "ToolTip": "D:\\project\\Adanvace0520shijianWinform\\ProductionSystem.DAL\\Class1.cs*",
+              "RelativeToolTip": "ProductionSystem.DAL\\Class1.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:30:25.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\project\\Adanvace0520shijianWinform\\Production.DLL\\Class1.cs",
+              "RelativeDocumentMoniker": "Production.DLL\\Class1.cs",
+              "ToolTip": "D:\\project\\Adanvace0520shijianWinform\\Production.DLL\\Class1.cs*",
+              "RelativeToolTip": "Production.DLL\\Class1.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:28:33.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\project\\Adanvace0520shijianWinform\\Adanvace0520shijianWinform\\Form1.cs",
+              "RelativeDocumentMoniker": "Adanvace0520shijianWinform\\Form1.cs",
+              "ToolTip": "D:\\project\\Adanvace0520shijianWinform\\Adanvace0520shijianWinform\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Adanvace0520shijianWinform\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:24:06.53Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

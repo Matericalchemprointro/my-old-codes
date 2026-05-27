@@ -1,0 +1,14 @@
+D:\project\ConsoleApp2\ProductionImformation\bin\Debug\ProductionImformation.exe.config
+D:\project\ConsoleApp2\ProductionImformation\bin\Debug\ProductionImformation.exe
+D:\project\ConsoleApp2\ProductionImformation\bin\Debug\ProductionImformation.pdb
+D:\project\ConsoleApp2\ProductionImformation\obj\Debug\ProductionImformation.csproj.AssemblyReference.cache
+D:\project\ConsoleApp2\ProductionImformation\obj\Debug\ProductionImformation.PoductImformation.resources
+D:\project\ConsoleApp2\ProductionImformation\obj\Debug\ProductionImformation.Properties.Resources.resources
+D:\project\ConsoleApp2\ProductionImformation\obj\Debug\ProductionImformation.csproj.GenerateResource.cache
+D:\project\ConsoleApp2\ProductionImformation\obj\Debug\ProductionImformation.csproj.CoreCompileInputs.cache
+D:\project\ConsoleApp2\ProductionImformation\obj\Debug\ProductionImformation.exe
+D:\project\ConsoleApp2\ProductionImformation\obj\Debug\ProductionImformation.pdb
+D:\project\ConsoleApp2\ProductionImformation\obj\Debug\ProductionImformation.FrmFileStream.resources
+D:\project\ConsoleApp2\ProductionImformation\bin\Debug\Newtonsoft.Json.dll
+D:\project\ConsoleApp2\ProductionImformation\obj\Debug\ProductionImformation.youwannaCarrental.resources
+D:\project\ConsoleApp2\ProductionImformation\obj\Debug\Producti.D053DB17.Up2Date

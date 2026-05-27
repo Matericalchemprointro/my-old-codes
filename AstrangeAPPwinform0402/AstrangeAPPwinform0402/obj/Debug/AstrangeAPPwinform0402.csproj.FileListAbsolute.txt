@@ -1,0 +1,17 @@
+D:\project\AstrangeAPPwinform0402\AstrangeAPPwinform0402\bin\Debug\AstrangeAPPwinform0402.exe.config
+D:\project\AstrangeAPPwinform0402\AstrangeAPPwinform0402\bin\Debug\AstrangeAPPwinform0402.exe
+D:\project\AstrangeAPPwinform0402\AstrangeAPPwinform0402\bin\Debug\AstrangeAPPwinform0402.pdb
+D:\project\AstrangeAPPwinform0402\AstrangeAPPwinform0402\bin\Debug\SunnyUI.Common.dll
+D:\project\AstrangeAPPwinform0402\AstrangeAPPwinform0402\bin\Debug\SunnyUI.dll
+D:\project\AstrangeAPPwinform0402\AstrangeAPPwinform0402\bin\Debug\SunnyUI.Common.xml
+D:\project\AstrangeAPPwinform0402\AstrangeAPPwinform0402\obj\Debug\AstrangeAPPwinform0402.csproj.AssemblyReference.cache
+D:\project\AstrangeAPPwinform0402\AstrangeAPPwinform0402\obj\Debug\AstrangeAPPwinform0402.dianming.resources
+D:\project\AstrangeAPPwinform0402\AstrangeAPPwinform0402\obj\Debug\AstrangeAPPwinform0402.form1.resources
+D:\project\AstrangeAPPwinform0402\AstrangeAPPwinform0402\obj\Debug\AstrangeAPPwinform0402.photowall.resources
+D:\project\AstrangeAPPwinform0402\AstrangeAPPwinform0402\obj\Debug\AstrangeAPPwinform0402.Properties.Resources.resources
+D:\project\AstrangeAPPwinform0402\AstrangeAPPwinform0402\obj\Debug\AstrangeAPPwinform0402.voiceText.resources
+D:\project\AstrangeAPPwinform0402\AstrangeAPPwinform0402\obj\Debug\AstrangeAPPwinform0402.csproj.GenerateResource.cache
+D:\project\AstrangeAPPwinform0402\AstrangeAPPwinform0402\obj\Debug\AstrangeAPPwinform0402.csproj.CoreCompileInputs.cache
+D:\project\AstrangeAPPwinform0402\AstrangeAPPwinform0402\obj\Debug\Astrange.50BA6463.Up2Date
+D:\project\AstrangeAPPwinform0402\AstrangeAPPwinform0402\obj\Debug\AstrangeAPPwinform0402.exe
+D:\project\AstrangeAPPwinform0402\AstrangeAPPwinform0402\obj\Debug\AstrangeAPPwinform0402.pdb

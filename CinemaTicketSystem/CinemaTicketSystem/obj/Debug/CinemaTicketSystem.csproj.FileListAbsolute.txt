@@ -1,0 +1,5 @@
+D:\project\CinemaTicketSystem\CinemaTicketSystem\obj\Debug\CinemaTicketSystem.csproj.AssemblyReference.cache
+D:\project\CinemaTicketSystem\CinemaTicketSystem\obj\Debug\CinemaTicketSystem.FrmMain.resources
+D:\project\CinemaTicketSystem\CinemaTicketSystem\obj\Debug\CinemaTicketSystem.Properties.Resources.resources
+D:\project\CinemaTicketSystem\CinemaTicketSystem\obj\Debug\CinemaTicketSystem.csproj.GenerateResource.cache
+D:\project\CinemaTicketSystem\CinemaTicketSystem\obj\Debug\CinemaTicketSystem.csproj.CoreCompileInputs.cache

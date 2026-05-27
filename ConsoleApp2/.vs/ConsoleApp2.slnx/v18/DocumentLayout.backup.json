@@ -1,0 +1,327 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\project\\ConsoleApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|d:\\project\\consoleapp2\\productionimformation\\youwannacarrental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|solutionrelative:productionimformation\\youwannacarrental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|d:\\project\\consoleapp2\\productionimformation\\rentalcarimformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|solutionrelative:productionimformation\\rentalcarimformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|d:\\project\\consoleapp2\\productionimformation\\youwannacarrental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|solutionrelative:productionimformation\\youwannacarrental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|d:\\project\\consoleapp2\\productionimformation\\truck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|solutionrelative:productionimformation\\truck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|d:\\project\\consoleapp2\\productionimformation\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|solutionrelative:productionimformation\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|d:\\project\\consoleapp2\\productionimformation\\poductimformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|solutionrelative:productionimformation\\poductimformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20D3C0F3-7C20-4470-B67F-F2121DDC36A8}|ConsoleApp2\\ConsoleApp2.csproj|d:\\project\\consoleapp2\\consoleapp2\\production.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20D3C0F3-7C20-4470-B67F-F2121DDC36A8}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\production.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20D3C0F3-7C20-4470-B67F-F2121DDC36A8}|ConsoleApp2\\ConsoleApp2.csproj|d:\\project\\consoleapp2\\consoleapp2\\playerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20D3C0F3-7C20-4470-B67F-F2121DDC36A8}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\playerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20D3C0F3-7C20-4470-B67F-F2121DDC36A8}|ConsoleApp2\\ConsoleApp2.csproj|d:\\project\\consoleapp2\\consoleapp2\\computerfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20D3C0F3-7C20-4470-B67F-F2121DDC36A8}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\computerfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20D3C0F3-7C20-4470-B67F-F2121DDC36A8}|ConsoleApp2\\ConsoleApp2.csproj|d:\\project\\consoleapp2\\consoleapp2\\desktop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20D3C0F3-7C20-4470-B67F-F2121DDC36A8}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\desktop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20D3C0F3-7C20-4470-B67F-F2121DDC36A8}|ConsoleApp2\\ConsoleApp2.csproj|d:\\project\\consoleapp2\\consoleapp2\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20D3C0F3-7C20-4470-B67F-F2121DDC36A8}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|d:\\project\\consoleapp2\\productionimformation\\frmfilestream.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|solutionrelative:productionimformation\\frmfilestream.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|d:\\project\\consoleapp2\\productionimformation\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|solutionrelative:productionimformation\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|d:\\project\\consoleapp2\\productionimformation\\frmfilestream.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|solutionrelative:productionimformation\\frmfilestream.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|d:\\project\\consoleapp2\\productionimformation\\poductimformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45E4671E-DD68-4639-AE26-050FAE446CAD}|ProductionImformation\\ProductionImformation.csproj|solutionrelative:productionimformation\\poductimformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20D3C0F3-7C20-4470-B67F-F2121DDC36A8}|ConsoleApp2\\ConsoleApp2.csproj|d:\\project\\consoleapp2\\consoleapp2\\ikeyboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20D3C0F3-7C20-4470-B67F-F2121DDC36A8}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\ikeyboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20D3C0F3-7C20-4470-B67F-F2121DDC36A8}|ConsoleApp2\\ConsoleApp2.csproj|d:\\project\\consoleapp2\\consoleapp2\\imouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20D3C0F3-7C20-4470-B67F-F2121DDC36A8}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\imouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20D3C0F3-7C20-4470-B67F-F2121DDC36A8}|ConsoleApp2\\ConsoleApp2.csproj|d:\\project\\consoleapp2\\consoleapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20D3C0F3-7C20-4470-B67F-F2121DDC36A8}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Truck.cs",
+              "DocumentMoniker": "D:\\project\\ConsoleApp2\\ProductionImformation\\Truck.cs",
+              "RelativeDocumentMoniker": "ProductionImformation\\Truck.cs",
+              "ToolTip": "D:\\project\\ConsoleApp2\\ProductionImformation\\Truck.cs*",
+              "RelativeToolTip": "ProductionImformation\\Truck.cs*",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA8wCEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T06:42:55.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Car.cs",
+              "DocumentMoniker": "D:\\project\\ConsoleApp2\\ProductionImformation\\Car.cs",
+              "RelativeDocumentMoniker": "ProductionImformation\\Car.cs",
+              "ToolTip": "D:\\project\\ConsoleApp2\\ProductionImformation\\Car.cs*",
+              "RelativeToolTip": "ProductionImformation\\Car.cs*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA3wBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T06:42:33.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RentalCarImformation.cs",
+              "DocumentMoniker": "D:\\project\\ConsoleApp2\\ProductionImformation\\RentalCarImformation.cs",
+              "RelativeDocumentMoniker": "ProductionImformation\\RentalCarImformation.cs",
+              "ToolTip": "D:\\project\\ConsoleApp2\\ProductionImformation\\RentalCarImformation.cs*",
+              "RelativeToolTip": "ProductionImformation\\RentalCarImformation.cs*",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwEEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T02:18:33.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "youwannaCarrental.cs",
+              "DocumentMoniker": "D:\\project\\ConsoleApp2\\ProductionImformation\\youwannaCarrental.cs",
+              "RelativeDocumentMoniker": "ProductionImformation\\youwannaCarrental.cs",
+              "ToolTip": "D:\\project\\ConsoleApp2\\ProductionImformation\\youwannaCarrental.cs*",
+              "RelativeToolTip": "ProductionImformation\\youwannaCarrental.cs*",
+              "ViewState": "AgIAALgAAAAAAAAAAAAiwNYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T01:44:45.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "youwannaCarrental.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\project\\ConsoleApp2\\ProductionImformation\\youwannaCarrental.cs",
+              "RelativeDocumentMoniker": "ProductionImformation\\youwannaCarrental.cs",
+              "ToolTip": "D:\\project\\ConsoleApp2\\ProductionImformation\\youwannaCarrental.cs [\u8BBE\u8BA1]*",
+              "RelativeToolTip": "ProductionImformation\\youwannaCarrental.cs [\u8BBE\u8BA1]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T01:14:31.999Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "student.cs",
+              "DocumentMoniker": "D:\\project\\ConsoleApp2\\ProductionImformation\\student.cs",
+              "RelativeDocumentMoniker": "ProductionImformation\\student.cs",
+              "ToolTip": "D:\\project\\ConsoleApp2\\ProductionImformation\\student.cs",
+              "RelativeToolTip": "ProductionImformation\\student.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T08:31:11.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FrmFileStream.cs",
+              "DocumentMoniker": "D:\\project\\ConsoleApp2\\ProductionImformation\\FrmFileStream.cs",
+              "RelativeDocumentMoniker": "ProductionImformation\\FrmFileStream.cs",
+              "ToolTip": "D:\\project\\ConsoleApp2\\ProductionImformation\\FrmFileStream.cs",
+              "RelativeToolTip": "ProductionImformation\\FrmFileStream.cs",
+              "ViewState": "AgIAAI0BAAAAAAAAAAAQwJIBAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T00:44:13.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmFileStream.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\project\\ConsoleApp2\\ProductionImformation\\FrmFileStream.cs",
+              "RelativeDocumentMoniker": "ProductionImformation\\FrmFileStream.cs",
+              "ToolTip": "D:\\project\\ConsoleApp2\\ProductionImformation\\FrmFileStream.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "ProductionImformation\\FrmFileStream.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T00:42:00.531Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PoductImformation.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\project\\ConsoleApp2\\ProductionImformation\\PoductImformation.cs",
+              "RelativeDocumentMoniker": "ProductionImformation\\PoductImformation.cs",
+              "ToolTip": "D:\\project\\ConsoleApp2\\ProductionImformation\\PoductImformation.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "ProductionImformation\\PoductImformation.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T06:52:14.037Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PoductImformation.cs",
+              "DocumentMoniker": "D:\\project\\ConsoleApp2\\ProductionImformation\\PoductImformation.cs",
+              "RelativeDocumentMoniker": "ProductionImformation\\PoductImformation.cs",
+              "ToolTip": "D:\\project\\ConsoleApp2\\ProductionImformation\\PoductImformation.cs",
+              "RelativeToolTip": "ProductionImformation\\PoductImformation.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAJkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T06:51:14.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Production.cs",
+              "DocumentMoniker": "D:\\project\\ConsoleApp2\\ConsoleApp2\\Production.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\Production.cs",
+              "ToolTip": "D:\\project\\ConsoleApp2\\ConsoleApp2\\Production.cs",
+              "RelativeToolTip": "ConsoleApp2\\Production.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T06:30:27.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PlayerInfo.cs",
+              "DocumentMoniker": "D:\\project\\ConsoleApp2\\ConsoleApp2\\PlayerInfo.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\PlayerInfo.cs",
+              "ToolTip": "D:\\project\\ConsoleApp2\\ConsoleApp2\\PlayerInfo.cs",
+              "RelativeToolTip": "ConsoleApp2\\PlayerInfo.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwCUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T01:38:16.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ComputerFactory.cs",
+              "DocumentMoniker": "D:\\project\\ConsoleApp2\\ConsoleApp2\\ComputerFactory.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\ComputerFactory.cs",
+              "ToolTip": "D:\\project\\ConsoleApp2\\ConsoleApp2\\ComputerFactory.cs",
+              "RelativeToolTip": "ConsoleApp2\\ComputerFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T08:46:33.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Laptop.cs",
+              "DocumentMoniker": "D:\\project\\ConsoleApp2\\ConsoleApp2\\Laptop.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\Laptop.cs",
+              "ToolTip": "D:\\project\\ConsoleApp2\\ConsoleApp2\\Laptop.cs",
+              "RelativeToolTip": "ConsoleApp2\\Laptop.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAcwAgAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T08:44:16.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Desktop.cs",
+              "DocumentMoniker": "D:\\project\\ConsoleApp2\\ConsoleApp2\\Desktop.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\Desktop.cs",
+              "ToolTip": "D:\\project\\ConsoleApp2\\ConsoleApp2\\Desktop.cs",
+              "RelativeToolTip": "ConsoleApp2\\Desktop.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA/wCwAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T08:30:21.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IKeyboard.cs",
+              "DocumentMoniker": "D:\\project\\ConsoleApp2\\ConsoleApp2\\IKeyboard.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\IKeyboard.cs",
+              "ToolTip": "D:\\project\\ConsoleApp2\\ConsoleApp2\\IKeyboard.cs",
+              "RelativeToolTip": "ConsoleApp2\\IKeyboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T08:26:59.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IMouse.cs",
+              "DocumentMoniker": "D:\\project\\ConsoleApp2\\ConsoleApp2\\IMouse.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\IMouse.cs",
+              "ToolTip": "D:\\project\\ConsoleApp2\\ConsoleApp2\\IMouse.cs",
+              "RelativeToolTip": "ConsoleApp2\\IMouse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T08:25:24.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\project\\ConsoleApp2\\ConsoleApp2\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\Program.cs",
+              "ToolTip": "D:\\project\\ConsoleApp2\\ConsoleApp2\\Program.cs",
+              "RelativeToolTip": "ConsoleApp2\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAuwCoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T08:23:24.499Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

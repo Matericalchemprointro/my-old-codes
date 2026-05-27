@@ -1,0 +1,10 @@
+D:\project\ProductMannagerSys\ProductMannagerSys\bin\Debug\ProductMannagerSys.exe.config
+D:\project\ProductMannagerSys\ProductMannagerSys\bin\Debug\ProductMannagerSys.exe
+D:\project\ProductMannagerSys\ProductMannagerSys\bin\Debug\ProductMannagerSys.pdb
+D:\project\ProductMannagerSys\ProductMannagerSys\obj\Debug\ProductMannagerSys.csproj.AssemblyReference.cache
+D:\project\ProductMannagerSys\ProductMannagerSys\obj\Debug\ProductMannagerSys.Form1.resources
+D:\project\ProductMannagerSys\ProductMannagerSys\obj\Debug\ProductMannagerSys.Properties.Resources.resources
+D:\project\ProductMannagerSys\ProductMannagerSys\obj\Debug\ProductMannagerSys.csproj.GenerateResource.cache
+D:\project\ProductMannagerSys\ProductMannagerSys\obj\Debug\ProductMannagerSys.csproj.CoreCompileInputs.cache
+D:\project\ProductMannagerSys\ProductMannagerSys\obj\Debug\ProductMannagerSys.exe
+D:\project\ProductMannagerSys\ProductMannagerSys\obj\Debug\ProductMannagerSys.pdb

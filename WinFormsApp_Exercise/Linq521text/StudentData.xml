@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<School>
+  <Students>
+    <Student Id="2077">
+      <Name>西门庆</Name>
+      <Age>35</Age>
+      <Sex>男</Sex>
+      <ClassroomId>2077</ClassroomId>
+    </Student>
+    <Student Id="2077">
+      <Name>潘金莲</Name>
+      <Age>23</Age>
+      <Sex>女</Sex>
+      <ClassroomId>2077</ClassroomId>
+    </Student>
+    <Student Id="2042">
+      <Name>张同学1</Name>
+      <Age>18</Age>
+      <Sex>男</Sex>
+      <ClassroomId>2042</ClassroomId>
+    </Student>
+    <Student Id="2042">
+      <Name>张同学2</Name>
+      <Age>19</Age>
+      <Sex>男</Sex>
+      <ClassroomId>2042</ClassroomId>
+    </Student>
+    <Student Id="2066">
+      <Name>张同学3</Name>
+      <Age>20</Age>
+      <Sex>男</Sex>
+      <ClassroomId>2066</ClassroomId>
+    </Student>
+    <Student Id="2066">
+      <Name>张同学4</Name>
+      <Age>22</Age>
+      <Sex>女</Sex>
+      <ClassroomId>2066</ClassroomId>
+    </Student>
+    <Student Id="2008">
+      <Name>张同学5</Name>
+      <Age>25</Age>
+      <Sex>女</Sex>
+      <ClassroomId>2008</ClassroomId>
+    </Student>
+  </Students>
+</School>

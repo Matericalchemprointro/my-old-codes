@@ -1,0 +1,78 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\project\\class0414\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D87A50FF-AA41-4B9C-AD24-2F8CD6DE5EF6}|class0414\\class0414.csproj|d:\\project\\class0414\\class0414\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D87A50FF-AA41-4B9C-AD24-2F8CD6DE5EF6}|class0414\\class0414.csproj|solutionrelative:class0414\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87A50FF-AA41-4B9C-AD24-2F8CD6DE5EF6}|class0414\\class0414.csproj|d:\\project\\class0414\\class0414\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87A50FF-AA41-4B9C-AD24-2F8CD6DE5EF6}|class0414\\class0414.csproj|solutionrelative:class0414\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87A50FF-AA41-4B9C-AD24-2F8CD6DE5EF6}|class0414\\class0414.csproj|d:\\project\\class0414\\class0414\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87A50FF-AA41-4B9C-AD24-2F8CD6DE5EF6}|class0414\\class0414.csproj|solutionrelative:class0414\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "student.cs",
+              "DocumentMoniker": "D:\\project\\class0414\\class0414\\student.cs",
+              "RelativeDocumentMoniker": "class0414\\student.cs",
+              "ToolTip": "D:\\project\\class0414\\class0414\\student.cs",
+              "RelativeToolTip": "class0414\\student.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA0wBwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T07:13:09.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\project\\class0414\\class0414\\Form1.cs",
+              "RelativeDocumentMoniker": "class0414\\Form1.cs",
+              "ToolTip": "D:\\project\\class0414\\class0414\\Form1.cs*",
+              "RelativeToolTip": "class0414\\Form1.cs*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T06:57:52.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\project\\class0414\\class0414\\Form1.cs",
+              "RelativeDocumentMoniker": "class0414\\Form1.cs",
+              "ToolTip": "D:\\project\\class0414\\class0414\\Form1.cs [\u8BBE\u8BA1]*",
+              "RelativeToolTip": "class0414\\Form1.cs [\u8BBE\u8BA1]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T01:56:39.746Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+D:\project\CsharpOOP0420fengzhuang\CsharpOOP0420fengzhuang\bin\Debug\CsharpOOP0420fengzhuang.exe.config
+D:\project\CsharpOOP0420fengzhuang\CsharpOOP0420fengzhuang\bin\Debug\CsharpOOP0420fengzhuang.exe
+D:\project\CsharpOOP0420fengzhuang\CsharpOOP0420fengzhuang\bin\Debug\CsharpOOP0420fengzhuang.pdb
+D:\project\CsharpOOP0420fengzhuang\CsharpOOP0420fengzhuang\obj\Debug\CsharpOOP0420fengzhuang.csproj.AssemblyReference.cache
+D:\project\CsharpOOP0420fengzhuang\CsharpOOP0420fengzhuang\obj\Debug\CsharpOOP0420fengzhuang.csproj.CoreCompileInputs.cache
+D:\project\CsharpOOP0420fengzhuang\CsharpOOP0420fengzhuang\obj\Debug\CsharpOOP0420fengzhuang.exe
+D:\project\CsharpOOP0420fengzhuang\CsharpOOP0420fengzhuang\obj\Debug\CsharpOOP0420fengzhuang.pdb

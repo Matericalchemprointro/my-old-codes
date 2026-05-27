@@ -1,0 +1,226 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\project\\CinemaTicketSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B7EE3D3-895D-4345-92AE-92D835CE3A7E}|CinemaSystem\\CinemaSystem.csproj|d:\\project\\cinematicketsystem\\cinemasystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B7EE3D3-895D-4345-92AE-92D835CE3A7E}|CinemaSystem\\CinemaSystem.csproj|solutionrelative:cinemasystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B7EE3D3-895D-4345-92AE-92D835CE3A7E}|CinemaSystem\\CinemaSystem.csproj|d:\\project\\cinematicketsystem\\cinemasystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6B7EE3D3-895D-4345-92AE-92D835CE3A7E}|CinemaSystem\\CinemaSystem.csproj|solutionrelative:cinemasystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B7EE3D3-895D-4345-92AE-92D835CE3A7E}|CinemaSystem\\CinemaSystem.csproj|d:\\project\\cinematicketsystem\\cinemasystem\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B7EE3D3-895D-4345-92AE-92D835CE3A7E}|CinemaSystem\\CinemaSystem.csproj|solutionrelative:cinemasystem\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B7EE3D3-895D-4345-92AE-92D835CE3A7E}|CinemaSystem\\CinemaSystem.csproj|d:\\project\\cinematicketsystem\\cinemasystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B7EE3D3-895D-4345-92AE-92D835CE3A7E}|CinemaSystem\\CinemaSystem.csproj|solutionrelative:cinemasystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B53E59-B67C-4656-8EBA-74410205BA4E}|MusicPlayer\\MusicPlayer.csproj|d:\\project\\cinematicketsystem\\musicplayer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B53E59-B67C-4656-8EBA-74410205BA4E}|MusicPlayer\\MusicPlayer.csproj|solutionrelative:musicplayer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B53E59-B67C-4656-8EBA-74410205BA4E}|MusicPlayer\\MusicPlayer.csproj|d:\\project\\cinematicketsystem\\musicplayer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F6B53E59-B67C-4656-8EBA-74410205BA4E}|MusicPlayer\\MusicPlayer.csproj|solutionrelative:musicplayer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD53DB8-637A-4AC1-8079-03F7A6CC2C79}|CinemaTicketSystem\\CinemaTicketSystem.csproj|d:\\project\\cinematicketsystem\\cinematicketsystem\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD53DB8-637A-4AC1-8079-03F7A6CC2C79}|CinemaTicketSystem\\CinemaTicketSystem.csproj|solutionrelative:cinematicketsystem\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B53E59-B67C-4656-8EBA-74410205BA4E}|MusicPlayer\\MusicPlayer.csproj|d:\\project\\cinematicketsystem\\musicplayer\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B53E59-B67C-4656-8EBA-74410205BA4E}|MusicPlayer\\MusicPlayer.csproj|solutionrelative:musicplayer\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B7EE3D3-895D-4345-92AE-92D835CE3A7E}|CinemaSystem\\CinemaSystem.csproj|d:\\project\\cinematicketsystem\\cinemasystem\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B7EE3D3-895D-4345-92AE-92D835CE3A7E}|CinemaSystem\\CinemaSystem.csproj|solutionrelative:cinemasystem\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B53E59-B67C-4656-8EBA-74410205BA4E}|MusicPlayer\\MusicPlayer.csproj|d:\\project\\cinematicketsystem\\musicplayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B53E59-B67C-4656-8EBA-74410205BA4E}|MusicPlayer\\MusicPlayer.csproj|solutionrelative:musicplayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B7EE3D3-895D-4345-92AE-92D835CE3A7E}|CinemaSystem\\CinemaSystem.csproj|d:\\project\\cinematicketsystem\\cinemasystem\\scheduleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B7EE3D3-895D-4345-92AE-92D835CE3A7E}|CinemaSystem\\CinemaSystem.csproj|solutionrelative:cinemasystem\\scheduleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B7EE3D3-895D-4345-92AE-92D835CE3A7E}|CinemaSystem\\CinemaSystem.csproj|d:\\project\\cinematicketsystem\\cinemasystem\\schedule.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6B7EE3D3-895D-4345-92AE-92D835CE3A7E}|CinemaSystem\\CinemaSystem.csproj|solutionrelative:cinemasystem\\schedule.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\project\\CinemaTicketSystem\\CinemaSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "CinemaSystem\\Form1.cs",
+              "ToolTip": "D:\\project\\CinemaTicketSystem\\CinemaSystem\\Form1.cs",
+              "RelativeToolTip": "CinemaSystem\\Form1.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAuwFwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T06:23:26.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "D:\\project\\CinemaTicketSystem\\CinemaTicketSystem\\Ticket.cs",
+              "RelativeDocumentMoniker": "CinemaTicketSystem\\Ticket.cs",
+              "ToolTip": "D:\\project\\CinemaTicketSystem\\CinemaTicketSystem\\Ticket.cs",
+              "RelativeToolTip": "CinemaTicketSystem\\Ticket.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wBcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T01:23:32.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\project\\CinemaTicketSystem\\MusicPlayer\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "MusicPlayer\\Form1.Designer.cs",
+              "ToolTip": "D:\\project\\CinemaTicketSystem\\MusicPlayer\\Form1.Designer.cs",
+              "RelativeToolTip": "MusicPlayer\\Form1.Designer.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAEwCQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T01:20:10.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\project\\CinemaTicketSystem\\MusicPlayer\\Program.cs",
+              "RelativeDocumentMoniker": "MusicPlayer\\Program.cs",
+              "ToolTip": "D:\\project\\CinemaTicketSystem\\MusicPlayer\\Program.cs",
+              "RelativeToolTip": "MusicPlayer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T01:07:19.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\project\\CinemaTicketSystem\\MusicPlayer\\Form1.cs",
+              "RelativeDocumentMoniker": "MusicPlayer\\Form1.cs",
+              "ToolTip": "D:\\project\\CinemaTicketSystem\\MusicPlayer\\Form1.cs",
+              "RelativeToolTip": "MusicPlayer\\Form1.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAOwCAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T01:03:49.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\project\\CinemaTicketSystem\\MusicPlayer\\Form1.cs",
+              "RelativeDocumentMoniker": "MusicPlayer\\Form1.cs",
+              "ToolTip": "D:\\project\\CinemaTicketSystem\\MusicPlayer\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "MusicPlayer\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T01:03:21.306Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "D:\\project\\CinemaTicketSystem\\CinemaSystem\\Ticket.cs",
+              "RelativeDocumentMoniker": "CinemaSystem\\Ticket.cs",
+              "ToolTip": "D:\\project\\CinemaTicketSystem\\CinemaSystem\\Ticket.cs",
+              "RelativeToolTip": "CinemaSystem\\Ticket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T00:52:27.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "D:\\project\\CinemaTicketSystem\\CinemaSystem\\Movie.cs",
+              "RelativeDocumentMoniker": "CinemaSystem\\Movie.cs",
+              "ToolTip": "D:\\project\\CinemaTicketSystem\\CinemaSystem\\Movie.cs",
+              "RelativeToolTip": "CinemaSystem\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T00:52:24.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\project\\CinemaTicketSystem\\CinemaSystem\\Program.cs",
+              "RelativeDocumentMoniker": "CinemaSystem\\Program.cs",
+              "ToolTip": "D:\\project\\CinemaTicketSystem\\CinemaSystem\\Program.cs",
+              "RelativeToolTip": "CinemaSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T00:51:35.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "schedule.xml",
+              "DocumentMoniker": "D:\\project\\CinemaTicketSystem\\CinemaSystem\\schedule.xml",
+              "RelativeDocumentMoniker": "CinemaSystem\\schedule.xml",
+              "ToolTip": "D:\\project\\CinemaTicketSystem\\CinemaSystem\\schedule.xml",
+              "RelativeToolTip": "CinemaSystem\\schedule.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-05-13T00:51:10.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ScheduleItem.cs",
+              "DocumentMoniker": "D:\\project\\CinemaTicketSystem\\CinemaSystem\\ScheduleItem.cs",
+              "RelativeDocumentMoniker": "CinemaSystem\\ScheduleItem.cs",
+              "ToolTip": "D:\\project\\CinemaTicketSystem\\CinemaSystem\\ScheduleItem.cs",
+              "RelativeToolTip": "CinemaSystem\\ScheduleItem.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T00:51:04.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\project\\CinemaTicketSystem\\CinemaSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "CinemaSystem\\Form1.cs",
+              "ToolTip": "D:\\project\\CinemaTicketSystem\\CinemaSystem\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "CinemaSystem\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T00:40:26.006Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

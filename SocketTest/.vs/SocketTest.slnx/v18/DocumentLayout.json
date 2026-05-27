@@ -1,0 +1,142 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\project\\SocketTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05F251C2-4A13-4873-B690-9C9E90719782}|SocketTest\\SocketTest.csproj|d:\\project\\sockettest\\sockettest\\serverconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05F251C2-4A13-4873-B690-9C9E90719782}|SocketTest\\SocketTest.csproj|solutionrelative:sockettest\\serverconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F251C2-4A13-4873-B690-9C9E90719782}|SocketTest\\SocketTest.csproj|d:\\project\\sockettest\\sockettest\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05F251C2-4A13-4873-B690-9C9E90719782}|SocketTest\\SocketTest.csproj|solutionrelative:sockettest\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F251C2-4A13-4873-B690-9C9E90719782}|SocketTest\\SocketTest.csproj|d:\\project\\sockettest\\sockettest\\msgmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05F251C2-4A13-4873-B690-9C9E90719782}|SocketTest\\SocketTest.csproj|solutionrelative:sockettest\\msgmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F251C2-4A13-4873-B690-9C9E90719782}|SocketTest\\SocketTest.csproj|d:\\project\\sockettest\\sockettest\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05F251C2-4A13-4873-B690-9C9E90719782}|SocketTest\\SocketTest.csproj|solutionrelative:sockettest\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F251C2-4A13-4873-B690-9C9E90719782}|SocketTest\\SocketTest.csproj|d:\\project\\sockettest\\sockettest\\serverconfig.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{05F251C2-4A13-4873-B690-9C9E90719782}|SocketTest\\SocketTest.csproj|solutionrelative:sockettest\\serverconfig.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F251C2-4A13-4873-B690-9C9E90719782}|SocketTest\\SocketTest.csproj|d:\\project\\sockettest\\sockettest\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05F251C2-4A13-4873-B690-9C9E90719782}|SocketTest\\SocketTest.csproj|solutionrelative:sockettest\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F251C2-4A13-4873-B690-9C9E90719782}|SocketTest\\SocketTest.csproj|d:\\project\\sockettest\\sockettest\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05F251C2-4A13-4873-B690-9C9E90719782}|SocketTest\\SocketTest.csproj|solutionrelative:sockettest\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\project\\SocketTest\\SocketTest\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "SocketTest\\Form1.Designer.cs",
+              "ToolTip": "D:\\project\\SocketTest\\SocketTest\\Form1.Designer.cs",
+              "RelativeToolTip": "SocketTest\\Form1.Designer.cs",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAawNEAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T01:29:04.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\project\\SocketTest\\SocketTest\\Form1.cs",
+              "RelativeDocumentMoniker": "SocketTest\\Form1.cs",
+              "ToolTip": "D:\\project\\SocketTest\\SocketTest\\Form1.cs",
+              "RelativeToolTip": "SocketTest\\Form1.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAIAwwFYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T01:22:38.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Property.cs",
+              "DocumentMoniker": "D:\\project\\SocketTest\\SocketTest\\Property.cs",
+              "RelativeDocumentMoniker": "SocketTest\\Property.cs",
+              "ToolTip": "D:\\project\\SocketTest\\SocketTest\\Property.cs",
+              "RelativeToolTip": "SocketTest\\Property.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T01:02:58.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServerConfig.cs",
+              "DocumentMoniker": "D:\\project\\SocketTest\\SocketTest\\ServerConfig.cs",
+              "RelativeDocumentMoniker": "SocketTest\\ServerConfig.cs",
+              "ToolTip": "D:\\project\\SocketTest\\SocketTest\\ServerConfig.cs",
+              "RelativeToolTip": "SocketTest\\ServerConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T01:02:39.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MsgManager.cs",
+              "DocumentMoniker": "D:\\project\\SocketTest\\SocketTest\\MsgManager.cs",
+              "RelativeDocumentMoniker": "SocketTest\\MsgManager.cs",
+              "ToolTip": "D:\\project\\SocketTest\\SocketTest\\MsgManager.cs",
+              "RelativeToolTip": "SocketTest\\MsgManager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T01:02:18.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ServerConfig.xml",
+              "DocumentMoniker": "D:\\project\\SocketTest\\SocketTest\\ServerConfig.xml",
+              "RelativeDocumentMoniker": "SocketTest\\ServerConfig.xml",
+              "ToolTip": "D:\\project\\SocketTest\\SocketTest\\ServerConfig.xml",
+              "RelativeToolTip": "SocketTest\\ServerConfig.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-05-27T00:56:11.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\project\\SocketTest\\SocketTest\\Form1.cs",
+              "RelativeDocumentMoniker": "SocketTest\\Form1.cs",
+              "ToolTip": "D:\\project\\SocketTest\\SocketTest\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "SocketTest\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T00:42:32.274Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

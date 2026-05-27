@@ -1,0 +1,10 @@
+D:\project\WinFormsApp_Exercise\Linq521text\obj\Debug\Linq521text.csproj.AssemblyReference.cache
+D:\project\WinFormsApp_Exercise\Linq521text\obj\Debug\Linq521text.Form1.resources
+D:\project\WinFormsApp_Exercise\Linq521text\obj\Debug\Linq521text.Properties.Resources.resources
+D:\project\WinFormsApp_Exercise\Linq521text\obj\Debug\Linq521text.csproj.GenerateResource.cache
+D:\project\WinFormsApp_Exercise\Linq521text\obj\Debug\Linq521text.csproj.CoreCompileInputs.cache
+D:\project\WinFormsApp_Exercise\Linq521text\bin\Debug\Linq521text.exe.config
+D:\project\WinFormsApp_Exercise\Linq521text\bin\Debug\Linq521text.exe
+D:\project\WinFormsApp_Exercise\Linq521text\bin\Debug\Linq521text.pdb
+D:\project\WinFormsApp_Exercise\Linq521text\obj\Debug\Linq521text.exe
+D:\project\WinFormsApp_Exercise\Linq521text\obj\Debug\Linq521text.pdb

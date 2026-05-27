@@ -1,0 +1,10 @@
+D:\project\WinFormsApp_Exercise\socket523TCP\bin\Debug\socket523TCP.exe.config
+D:\project\WinFormsApp_Exercise\socket523TCP\bin\Debug\socket523TCP.exe
+D:\project\WinFormsApp_Exercise\socket523TCP\bin\Debug\socket523TCP.pdb
+D:\project\WinFormsApp_Exercise\socket523TCP\obj\Debug\socket523TCP.csproj.AssemblyReference.cache
+D:\project\WinFormsApp_Exercise\socket523TCP\obj\Debug\socket523TCP.Form1.resources
+D:\project\WinFormsApp_Exercise\socket523TCP\obj\Debug\socket523TCP.Properties.Resources.resources
+D:\project\WinFormsApp_Exercise\socket523TCP\obj\Debug\socket523TCP.csproj.GenerateResource.cache
+D:\project\WinFormsApp_Exercise\socket523TCP\obj\Debug\socket523TCP.csproj.CoreCompileInputs.cache
+D:\project\WinFormsApp_Exercise\socket523TCP\obj\Debug\socket523TCP.exe
+D:\project\WinFormsApp_Exercise\socket523TCP\obj\Debug\socket523TCP.pdb

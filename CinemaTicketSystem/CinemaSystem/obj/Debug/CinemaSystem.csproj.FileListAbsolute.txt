@@ -1,0 +1,10 @@
+D:\project\CinemaTicketSystem\CinemaSystem\bin\Debug\CinemaSystem.exe.config
+D:\project\CinemaTicketSystem\CinemaSystem\bin\Debug\CinemaSystem.exe
+D:\project\CinemaTicketSystem\CinemaSystem\bin\Debug\CinemaSystem.pdb
+D:\project\CinemaTicketSystem\CinemaSystem\obj\Debug\CinemaSystem.csproj.AssemblyReference.cache
+D:\project\CinemaTicketSystem\CinemaSystem\obj\Debug\CinemaSystem.Form1.resources
+D:\project\CinemaTicketSystem\CinemaSystem\obj\Debug\CinemaSystem.Properties.Resources.resources
+D:\project\CinemaTicketSystem\CinemaSystem\obj\Debug\CinemaSystem.csproj.GenerateResource.cache
+D:\project\CinemaTicketSystem\CinemaSystem\obj\Debug\CinemaSystem.csproj.CoreCompileInputs.cache
+D:\project\CinemaTicketSystem\CinemaSystem\obj\Debug\CinemaSystem.exe
+D:\project\CinemaTicketSystem\CinemaSystem\obj\Debug\CinemaSystem.pdb

@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8" ?> 
+<!--这是用于存储学生信息的文档，平时也可以存用户信息-->
+<!--每个xml文件只能有一个根节点，用于把用户信息存储在本地，html是高级的它-->
+<!--在尖括号里面加的是尖括号的属性，而两个尖括号怼着的中间是节点元素的文本值-->
+<!--student的父节点是people，student的子节点是姓名年龄性别-->
+<!--通过学号这个唯一的作为一个标签进行标记放在第二层节点-->
+<!---->
+<people remark="人">
+	<student stuNo="1010">
+		<name _name=" 姓名">jerry</name>
+		<sex _sex="性别">male</sex>
+		<age _age =" 年龄">10000</age>
+	</student>
+	<name>jenny</name>
+	<sex>female</sex>
+	<age>24</age>
+</people>	

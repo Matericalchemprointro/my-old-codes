@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="Linq521CONSOLE/Linq521CONSOLE.csproj" Id="67e614ac-13a9-4ff7-b0dc-fde7671d64e3" />
+  <Project Path="Linq521text/Linq521text.csproj" Id="6fdc21ab-0e10-44e4-87e8-7af5bcdb7e26" />
+  <Project Path="socket523TCP/socket523TCP.csproj" Id="2bb42e49-04ef-4468-bc8e-73da40102085" />
+  <Project Path="Thread0522consoleAF/Thread0522consoleAF.csproj" Id="d8ae1006-a745-44b4-89d9-c9d8733c00da" />
+  <Project Path="WindowsFormsApp1/WindowsFormsApp1.csproj" Id="0e8de86c-7e9b-407b-88c5-db5948cf70dd" />
+  <Project Path="WinFormsApp_Exercise/WinFormsApp_Exercise.csproj" Id="9fda9758-2dc3-46a2-86b5-768b2b41a948" />
+  <Project Path="XmltoLinqWithCameraTest522/XmltoLinqWithCameraTest522.csproj" Id="675e047e-7e8c-4d37-a0ba-1c5fbee7047e" />
+</Solution>

@@ -1,0 +1,10 @@
+D:\project\class0414\class0414\obj\Debug\class0414.csproj.AssemblyReference.cache
+D:\project\class0414\class0414\obj\Debug\class0414.Form1.resources
+D:\project\class0414\class0414\obj\Debug\class0414.Properties.Resources.resources
+D:\project\class0414\class0414\obj\Debug\class0414.csproj.GenerateResource.cache
+D:\project\class0414\class0414\obj\Debug\class0414.csproj.CoreCompileInputs.cache
+D:\project\class0414\class0414\bin\Debug\class0414.exe.config
+D:\project\class0414\class0414\bin\Debug\class0414.exe
+D:\project\class0414\class0414\bin\Debug\class0414.pdb
+D:\project\class0414\class0414\obj\Debug\class0414.exe
+D:\project\class0414\class0414\obj\Debug\class0414.pdb

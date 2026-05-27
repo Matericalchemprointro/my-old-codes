@@ -1,0 +1,7 @@
+D:\project\WinFormsApp_Exercise\Linq521CONSOLE\bin\Debug\Linq521CONSOLE.exe.config
+D:\project\WinFormsApp_Exercise\Linq521CONSOLE\bin\Debug\Linq521CONSOLE.exe
+D:\project\WinFormsApp_Exercise\Linq521CONSOLE\bin\Debug\Linq521CONSOLE.pdb
+D:\project\WinFormsApp_Exercise\Linq521CONSOLE\obj\Debug\Linq521CONSOLE.csproj.AssemblyReference.cache
+D:\project\WinFormsApp_Exercise\Linq521CONSOLE\obj\Debug\Linq521CONSOLE.csproj.CoreCompileInputs.cache
+D:\project\WinFormsApp_Exercise\Linq521CONSOLE\obj\Debug\Linq521CONSOLE.exe
+D:\project\WinFormsApp_Exercise\Linq521CONSOLE\obj\Debug\Linq521CONSOLE.pdb

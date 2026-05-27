@@ -1,0 +1,11 @@
+D:\project\loginsite0421\loginsite0421\bin\Debug\loginsite0421.exe.config
+D:\project\loginsite0421\loginsite0421\bin\Debug\loginsite0421.exe
+D:\project\loginsite0421\loginsite0421\bin\Debug\loginsite0421.pdb
+D:\project\loginsite0421\loginsite0421\obj\Debug\loginsite0421.csproj.AssemblyReference.cache
+D:\project\loginsite0421\loginsite0421\obj\Debug\loginsite0421.FRMlogin.resources
+D:\project\loginsite0421\loginsite0421\obj\Debug\loginsite0421.Properties.Resources.resources
+D:\project\loginsite0421\loginsite0421\obj\Debug\loginsite0421.csproj.GenerateResource.cache
+D:\project\loginsite0421\loginsite0421\obj\Debug\loginsite0421.csproj.CoreCompileInputs.cache
+D:\project\loginsite0421\loginsite0421\obj\Debug\loginsite0421.exe
+D:\project\loginsite0421\loginsite0421\obj\Debug\loginsite0421.pdb
+D:\project\loginsite0421\loginsite0421\obj\Debug\loginsite0421.FRMsignup.resources

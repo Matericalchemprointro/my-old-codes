@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\project\\loginsite0421\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B11136F6-ACC5-48C2-936C-648006EE0DD4}|CH08Demo\\CH08Demo.csproj|d:\\project\\loginsite0421\\ch08demo\\fashi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B11136F6-ACC5-48C2-936C-648006EE0DD4}|CH08Demo\\CH08Demo.csproj|solutionrelative:ch08demo\\fashi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B11136F6-ACC5-48C2-936C-648006EE0DD4}|CH08Demo\\CH08Demo.csproj|d:\\project\\loginsite0421\\ch08demo\\hero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B11136F6-ACC5-48C2-936C-648006EE0DD4}|CH08Demo\\CH08Demo.csproj|solutionrelative:ch08demo\\hero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B11136F6-ACC5-48C2-936C-648006EE0DD4}|CH08Demo\\CH08Demo.csproj|d:\\project\\loginsite0421\\ch08demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B11136F6-ACC5-48C2-936C-648006EE0DD4}|CH08Demo\\CH08Demo.csproj|solutionrelative:ch08demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B11136F6-ACC5-48C2-936C-648006EE0DD4}|CH08Demo\\CH08Demo.csproj|d:\\project\\loginsite0421\\ch08demo\\fuzhu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B11136F6-ACC5-48C2-936C-648006EE0DD4}|CH08Demo\\CH08Demo.csproj|solutionrelative:ch08demo\\fuzhu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B11136F6-ACC5-48C2-936C-648006EE0DD4}|CH08Demo\\CH08Demo.csproj|d:\\project\\loginsite0421\\ch08demo\\cike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B11136F6-ACC5-48C2-936C-648006EE0DD4}|CH08Demo\\CH08Demo.csproj|solutionrelative:ch08demo\\cike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "cike.cs",
+              "DocumentMoniker": "D:\\project\\loginsite0421\\CH08Demo\\cike.cs",
+              "RelativeDocumentMoniker": "CH08Demo\\cike.cs",
+              "ToolTip": "D:\\project\\loginsite0421\\CH08Demo\\cike.cs*",
+              "RelativeToolTip": "CH08Demo\\cike.cs*",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAxwAwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T08:16:59.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "fuzhu.cs",
+              "DocumentMoniker": "D:\\project\\loginsite0421\\CH08Demo\\fuzhu.cs",
+              "RelativeDocumentMoniker": "CH08Demo\\fuzhu.cs",
+              "ToolTip": "D:\\project\\loginsite0421\\CH08Demo\\fuzhu.cs*",
+              "RelativeToolTip": "CH08Demo\\fuzhu.cs*",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T08:16:42.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "fashi.cs",
+              "DocumentMoniker": "D:\\project\\loginsite0421\\CH08Demo\\fashi.cs",
+              "RelativeDocumentMoniker": "CH08Demo\\fashi.cs",
+              "ToolTip": "D:\\project\\loginsite0421\\CH08Demo\\fashi.cs*",
+              "RelativeToolTip": "CH08Demo\\fashi.cs*",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T08:16:23.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "hero.cs",
+              "DocumentMoniker": "D:\\project\\loginsite0421\\CH08Demo\\hero.cs",
+              "RelativeDocumentMoniker": "CH08Demo\\hero.cs",
+              "ToolTip": "D:\\project\\loginsite0421\\CH08Demo\\hero.cs*",
+              "RelativeToolTip": "CH08Demo\\hero.cs*",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAwBEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T08:16:13.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\project\\loginsite0421\\CH08Demo\\Program.cs",
+              "RelativeDocumentMoniker": "CH08Demo\\Program.cs",
+              "ToolTip": "D:\\project\\loginsite0421\\CH08Demo\\Program.cs*",
+              "RelativeToolTip": "CH08Demo\\Program.cs*",
+              "ViewState": "AgIAACsAAAAAAAAAAAAxwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T08:14:56.109Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

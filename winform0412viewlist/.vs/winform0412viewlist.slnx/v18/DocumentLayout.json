@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\project\\winform0412viewlist\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71CEBD82-18ED-4944-AF64-DC1D3F787C84}|winform0412viewlist\\winform0412viewlist.csproj|d:\\project\\winform0412viewlist\\winform0412viewlist\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71CEBD82-18ED-4944-AF64-DC1D3F787C84}|winform0412viewlist\\winform0412viewlist.csproj|solutionrelative:winform0412viewlist\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71CEBD82-18ED-4944-AF64-DC1D3F787C84}|winform0412viewlist\\winform0412viewlist.csproj|d:\\project\\winform0412viewlist\\winform0412viewlist\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{71CEBD82-18ED-4944-AF64-DC1D3F787C84}|winform0412viewlist\\winform0412viewlist.csproj|solutionrelative:winform0412viewlist\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71CEBD82-18ED-4944-AF64-DC1D3F787C84}|winform0412viewlist\\winform0412viewlist.csproj|d:\\project\\winform0412viewlist\\winform0412viewlist\\frmeditstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71CEBD82-18ED-4944-AF64-DC1D3F787C84}|winform0412viewlist\\winform0412viewlist.csproj|solutionrelative:winform0412viewlist\\frmeditstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71CEBD82-18ED-4944-AF64-DC1D3F787C84}|winform0412viewlist\\winform0412viewlist.csproj|d:\\project\\winform0412viewlist\\winform0412viewlist\\homework04132.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{71CEBD82-18ED-4944-AF64-DC1D3F787C84}|winform0412viewlist\\winform0412viewlist.csproj|solutionrelative:winform0412viewlist\\homework04132.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71CEBD82-18ED-4944-AF64-DC1D3F787C84}|winform0412viewlist\\winform0412viewlist.csproj|d:\\project\\winform0412viewlist\\winform0412viewlist\\frmeditstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{71CEBD82-18ED-4944-AF64-DC1D3F787C84}|winform0412viewlist\\winform0412viewlist.csproj|solutionrelative:winform0412viewlist\\frmeditstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\project\\winform0412viewlist\\winform0412viewlist\\Form1.cs",
+              "RelativeDocumentMoniker": "winform0412viewlist\\Form1.cs",
+              "ToolTip": "D:\\project\\winform0412viewlist\\winform0412viewlist\\Form1.cs",
+              "RelativeToolTip": "winform0412viewlist\\Form1.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAAAKMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T08:48:11.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\project\\winform0412viewlist\\winform0412viewlist\\Form1.cs",
+              "RelativeDocumentMoniker": "winform0412viewlist\\Form1.cs",
+              "ToolTip": "D:\\project\\winform0412viewlist\\winform0412viewlist\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "winform0412viewlist\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T08:19:11.484Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmEditStudent.cs",
+              "DocumentMoniker": "D:\\project\\winform0412viewlist\\winform0412viewlist\\FrmEditStudent.cs",
+              "RelativeDocumentMoniker": "winform0412viewlist\\FrmEditStudent.cs",
+              "ToolTip": "D:\\project\\winform0412viewlist\\winform0412viewlist\\FrmEditStudent.cs",
+              "RelativeToolTip": "winform0412viewlist\\FrmEditStudent.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAAAHIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T08:16:27.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmEditStudent.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\project\\winform0412viewlist\\winform0412viewlist\\FrmEditStudent.cs",
+              "RelativeDocumentMoniker": "winform0412viewlist\\FrmEditStudent.cs",
+              "ToolTip": "D:\\project\\winform0412viewlist\\winform0412viewlist\\FrmEditStudent.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "winform0412viewlist\\FrmEditStudent.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T07:06:08.854Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "homework04132.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\project\\winform0412viewlist\\winform0412viewlist\\homework04132.cs",
+              "RelativeDocumentMoniker": "winform0412viewlist\\homework04132.cs",
+              "ToolTip": "D:\\project\\winform0412viewlist\\winform0412viewlist\\homework04132.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "winform0412viewlist\\homework04132.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T01:10:49.633Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ShebeiPeizhi>
+  <Camera id="CameraB">
+    <Kuan>150</Kuan>
+    <Gao>160</Gao>
+    <Chicun>15</Chicun>
+    <Jiekou>CXP</Jiekou>
+  </Camera>
+  <Camera id="CameraA">
+    <Kuan>10000</Kuan>
+    <Gao>1000</Gao>
+    <Chicun>4</Chicun>
+    <Jiekou>CXP</Jiekou>
+  </Camera>
+</ShebeiPeizhi>

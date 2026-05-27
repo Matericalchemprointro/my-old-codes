@@ -1,0 +1,7 @@
+D:\project\WinFormsApp_Exercise\Thread0522consoleAF\bin\Debug\Thread0522consoleAF.exe.config
+D:\project\WinFormsApp_Exercise\Thread0522consoleAF\bin\Debug\Thread0522consoleAF.exe
+D:\project\WinFormsApp_Exercise\Thread0522consoleAF\bin\Debug\Thread0522consoleAF.pdb
+D:\project\WinFormsApp_Exercise\Thread0522consoleAF\obj\Debug\Thread0522consoleAF.csproj.AssemblyReference.cache
+D:\project\WinFormsApp_Exercise\Thread0522consoleAF\obj\Debug\Thread0522consoleAF.csproj.CoreCompileInputs.cache
+D:\project\WinFormsApp_Exercise\Thread0522consoleAF\obj\Debug\Thread0522consoleAF.exe
+D:\project\WinFormsApp_Exercise\Thread0522consoleAF\obj\Debug\Thread0522consoleAF.pdb

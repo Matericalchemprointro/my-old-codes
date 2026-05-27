@@ -1,0 +1,40 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\project\\Adanvace0520shijianWinform\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2605510-78AE-4D6E-A414-E4C769688117}|Adanvace0520shijianWinform\\Adanvace0520shijianWinform.csproj|d:\\project\\adanvace0520shijianwinform\\adanvace0520shijianwinform\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C2605510-78AE-4D6E-A414-E4C769688117}|Adanvace0520shijianWinform\\Adanvace0520shijianWinform.csproj|solutionrelative:adanvace0520shijianwinform\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\project\\Adanvace0520shijianWinform\\Adanvace0520shijianWinform\\Form1.cs",
+              "RelativeDocumentMoniker": "Adanvace0520shijianWinform\\Form1.cs",
+              "ToolTip": "D:\\project\\Adanvace0520shijianWinform\\Adanvace0520shijianWinform\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Adanvace0520shijianWinform\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:24:06.53Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

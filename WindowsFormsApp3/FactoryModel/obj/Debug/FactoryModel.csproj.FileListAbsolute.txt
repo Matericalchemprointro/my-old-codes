@@ -1,0 +1,10 @@
+D:\project\WindowsFormsApp3\FactoryModel\bin\Debug\FactoryModel.exe.config
+D:\project\WindowsFormsApp3\FactoryModel\bin\Debug\FactoryModel.exe
+D:\project\WindowsFormsApp3\FactoryModel\bin\Debug\FactoryModel.pdb
+D:\project\WindowsFormsApp3\FactoryModel\obj\Debug\FactoryModel.csproj.AssemblyReference.cache
+D:\project\WindowsFormsApp3\FactoryModel\obj\Debug\FactoryModel.Form1.resources
+D:\project\WindowsFormsApp3\FactoryModel\obj\Debug\FactoryModel.Properties.Resources.resources
+D:\project\WindowsFormsApp3\FactoryModel\obj\Debug\FactoryModel.csproj.GenerateResource.cache
+D:\project\WindowsFormsApp3\FactoryModel\obj\Debug\FactoryModel.csproj.CoreCompileInputs.cache
+D:\project\WindowsFormsApp3\FactoryModel\obj\Debug\FactoryModel.exe
+D:\project\WindowsFormsApp3\FactoryModel\obj\Debug\FactoryModel.pdb

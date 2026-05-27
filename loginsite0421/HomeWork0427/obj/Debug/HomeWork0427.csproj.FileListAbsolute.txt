@@ -1,0 +1,10 @@
+D:\project\loginsite0421\HomeWork0427\bin\Debug\HomeWork0427.exe.config
+D:\project\loginsite0421\HomeWork0427\bin\Debug\HomeWork0427.exe
+D:\project\loginsite0421\HomeWork0427\bin\Debug\HomeWork0427.pdb
+D:\project\loginsite0421\HomeWork0427\obj\Debug\HomeWork0427.csproj.AssemblyReference.cache
+D:\project\loginsite0421\HomeWork0427\obj\Debug\HomeWork0427.Form1.resources
+D:\project\loginsite0421\HomeWork0427\obj\Debug\HomeWork0427.Properties.Resources.resources
+D:\project\loginsite0421\HomeWork0427\obj\Debug\HomeWork0427.csproj.GenerateResource.cache
+D:\project\loginsite0421\HomeWork0427\obj\Debug\HomeWork0427.csproj.CoreCompileInputs.cache
+D:\project\loginsite0421\HomeWork0427\obj\Debug\HomeWork0427.exe
+D:\project\loginsite0421\HomeWork0427\obj\Debug\HomeWork0427.pdb

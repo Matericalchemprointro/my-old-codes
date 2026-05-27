@@ -1,0 +1,7 @@
+D:\project\loginsite0421\OOP0421zhileixing\bin\Debug\OOP0421zhileixing.exe.config
+D:\project\loginsite0421\OOP0421zhileixing\bin\Debug\OOP0421zhileixing.exe
+D:\project\loginsite0421\OOP0421zhileixing\bin\Debug\OOP0421zhileixing.pdb
+D:\project\loginsite0421\OOP0421zhileixing\obj\Debug\OOP0421zhileixing.csproj.AssemblyReference.cache
+D:\project\loginsite0421\OOP0421zhileixing\obj\Debug\OOP0421zhileixing.csproj.CoreCompileInputs.cache
+D:\project\loginsite0421\OOP0421zhileixing\obj\Debug\OOP0421zhileixing.exe
+D:\project\loginsite0421\OOP0421zhileixing\obj\Debug\OOP0421zhileixing.pdb

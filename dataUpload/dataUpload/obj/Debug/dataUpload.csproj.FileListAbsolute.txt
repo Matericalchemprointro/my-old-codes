@@ -1,0 +1,10 @@
+D:\project\dataUpload\dataUpload\bin\Debug\dataUpload.exe.config
+D:\project\dataUpload\dataUpload\bin\Debug\dataUpload.exe
+D:\project\dataUpload\dataUpload\bin\Debug\dataUpload.pdb
+D:\project\dataUpload\dataUpload\obj\Debug\dataUpload.csproj.AssemblyReference.cache
+D:\project\dataUpload\dataUpload\obj\Debug\dataUpload.Form1.resources
+D:\project\dataUpload\dataUpload\obj\Debug\dataUpload.Properties.Resources.resources
+D:\project\dataUpload\dataUpload\obj\Debug\dataUpload.csproj.GenerateResource.cache
+D:\project\dataUpload\dataUpload\obj\Debug\dataUpload.csproj.CoreCompileInputs.cache
+D:\project\dataUpload\dataUpload\obj\Debug\dataUpload.exe
+D:\project\dataUpload\dataUpload\obj\Debug\dataUpload.pdb

@@ -1,0 +1,9 @@
+D:\project\CinemaTicketSystem\MovieTickerSystem\obj\Debug\MovieTickerSystem.csproj.AssemblyReference.cache
+D:\project\CinemaTicketSystem\MovieTickerSystem\obj\Debug\MovieTickerSystem.Properties.Resources.resources
+D:\project\CinemaTicketSystem\MovieTickerSystem\obj\Debug\MovieTickerSystem.csproj.GenerateResource.cache
+D:\project\CinemaTicketSystem\MovieTickerSystem\obj\Debug\MovieTickerSystem.csproj.CoreCompileInputs.cache
+D:\project\CinemaTicketSystem\MovieTickerSystem\bin\Debug\MovieTickerSystem.exe.config
+D:\project\CinemaTicketSystem\MovieTickerSystem\bin\Debug\MovieTickerSystem.exe
+D:\project\CinemaTicketSystem\MovieTickerSystem\bin\Debug\MovieTickerSystem.pdb
+D:\project\CinemaTicketSystem\MovieTickerSystem\obj\Debug\MovieTickerSystem.exe
+D:\project\CinemaTicketSystem\MovieTickerSystem\obj\Debug\MovieTickerSystem.pdb

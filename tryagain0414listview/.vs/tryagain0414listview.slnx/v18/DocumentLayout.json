@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\project\\tryagain0414listview\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{78C1895A-B217-48D8-8AC9-CDCF383CCDE6}|tryagain0414listview\\tryagain0414listview.csproj|D:\\project\\tryagain0414listview\\tryagain0414listview\\frmeditstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78C1895A-B217-48D8-8AC9-CDCF383CCDE6}|tryagain0414listview\\tryagain0414listview.csproj|solutionrelative:tryagain0414listview\\frmeditstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78C1895A-B217-48D8-8AC9-CDCF383CCDE6}|tryagain0414listview\\tryagain0414listview.csproj|d:\\project\\tryagain0414listview\\tryagain0414listview\\frmeditstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{78C1895A-B217-48D8-8AC9-CDCF383CCDE6}|tryagain0414listview\\tryagain0414listview.csproj|solutionrelative:tryagain0414listview\\frmeditstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78C1895A-B217-48D8-8AC9-CDCF383CCDE6}|tryagain0414listview\\tryagain0414listview.csproj|D:\\project\\tryagain0414listview\\tryagain0414listview\\frmstudentlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78C1895A-B217-48D8-8AC9-CDCF383CCDE6}|tryagain0414listview\\tryagain0414listview.csproj|solutionrelative:tryagain0414listview\\frmstudentlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78C1895A-B217-48D8-8AC9-CDCF383CCDE6}|tryagain0414listview\\tryagain0414listview.csproj|D:\\project\\tryagain0414listview\\tryagain0414listview\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78C1895A-B217-48D8-8AC9-CDCF383CCDE6}|tryagain0414listview\\tryagain0414listview.csproj|solutionrelative:tryagain0414listview\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78C1895A-B217-48D8-8AC9-CDCF383CCDE6}|tryagain0414listview\\tryagain0414listview.csproj|D:\\project\\tryagain0414listview\\tryagain0414listview\\frmstudentlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{78C1895A-B217-48D8-8AC9-CDCF383CCDE6}|tryagain0414listview\\tryagain0414listview.csproj|solutionrelative:tryagain0414listview\\frmstudentlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmEditStudent.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\project\\tryagain0414listview\\tryagain0414listview\\FrmEditStudent.cs",
+              "RelativeDocumentMoniker": "tryagain0414listview\\FrmEditStudent.cs",
+              "ToolTip": "D:\\project\\tryagain0414listview\\tryagain0414listview\\FrmEditStudent.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "tryagain0414listview\\FrmEditStudent.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:04:53.39Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmEditStudent.cs",
+              "DocumentMoniker": "D:\\project\\tryagain0414listview\\tryagain0414listview\\FrmEditStudent.cs",
+              "RelativeDocumentMoniker": "tryagain0414listview\\FrmEditStudent.cs",
+              "ToolTip": "D:\\project\\tryagain0414listview\\tryagain0414listview\\FrmEditStudent.cs",
+              "RelativeToolTip": "tryagain0414listview\\FrmEditStudent.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:11:30.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\project\\tryagain0414listview\\tryagain0414listview\\Student.cs",
+              "RelativeDocumentMoniker": "tryagain0414listview\\Student.cs",
+              "ToolTip": "D:\\project\\tryagain0414listview\\tryagain0414listview\\Student.cs*",
+              "RelativeToolTip": "tryagain0414listview\\Student.cs*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:56:36.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmStudentList.cs",
+              "DocumentMoniker": "D:\\project\\tryagain0414listview\\tryagain0414listview\\FrmStudentList.cs",
+              "RelativeDocumentMoniker": "tryagain0414listview\\FrmStudentList.cs",
+              "ToolTip": "D:\\project\\tryagain0414listview\\tryagain0414listview\\FrmStudentList.cs*",
+              "RelativeToolTip": "tryagain0414listview\\FrmStudentList.cs*",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwCsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:51:57.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmStudentList.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\project\\tryagain0414listview\\tryagain0414listview\\FrmStudentList.cs",
+              "RelativeDocumentMoniker": "tryagain0414listview\\FrmStudentList.cs",
+              "ToolTip": "D:\\project\\tryagain0414listview\\tryagain0414listview\\FrmStudentList.cs [\u8BBE\u8BA1]*",
+              "RelativeToolTip": "tryagain0414listview\\FrmStudentList.cs [\u8BBE\u8BA1]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:43:52.177Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
